@@ -1,0 +1,78 @@
+canonical_identifier: bkk:krp/KR6v0249/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0249/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 巨始光等造像碑
+  identifiers:
+    krp: KR6v0249
+    cbeta: I01n0042
+    cbeta_old_id: I01n0042
+    authorityid: CA0008177
+    json_key: I0042
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0042.xml
+    old_id: I01n0042
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0249_000-I.yaml, hash: 'sha256:e236e40c94c47f42cfd1ed7f0b4c33f47a754d0977be5785ce34bb8d7a61265e'}
+  - {seq: 1, filename: KR6v0249_001-I.yaml, hash: 'sha256:81cac077351ccec9d46b112497dd5311ecb7569cadc68a2fb6387eba6863c426'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0249_000-I.markers.yaml, hash: 'sha256:a12dbc501174b092a5e218deb7751fc164b8972f67e4855b07c03f72026849e1'}
+  - {seq: 1, role: markers, filename: assets/KR6v0249_001-I.markers.yaml, hash: 'sha256:30656d243085a703408e403e11eba4f8c6102b39ef4dcc2a52f9b2d38cadd65c'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0249_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 2123
+  label: 巨始光等造像碑
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0249_I_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一　碑陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0249_I_001-mulu-2
+    span:
+    - body
+    - 1046
+    - 1046
+  label: 之二　碑陰
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0249_I_001-mulu-3
+    span:
+    - body
+    - 1718
+    - 1718
+  label: 之三　碑側
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0249_I_001-mulu-4
+    span:
+    - body
+    - 1869
+    - 1869
+  label: 之四　碑側
+  type: mulu
+  level: 1
+hash: sha256:4d537ad6e17ed2b0c09c34c702eccc1d3daf80474901351094e9c09fe39626a0

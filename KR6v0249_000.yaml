@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0249/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 巨始光等造像碑
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0042.xml
+    old_id: I01n0042
+hash: sha256:e236e40c94c47f42cfd1ed7f0b4c33f47a754d0977be5785ce34bb8d7a61265e
