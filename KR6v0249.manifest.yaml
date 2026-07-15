@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0249/v1
 canonical_location: https://kanripo.org/bkk/KR6v0249/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 巨始光等造像碑
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0249_000.yaml, hash: 'sha256:e236e40c94c47f42cfd1ed7f0b4c33f47a754d0977be5785ce34bb8d7a61265e'}
-  - {seq: 1, filename: KR6v0249_001.yaml, hash: 'sha256:81cac077351ccec9d46b112497dd5311ecb7569cadc68a2fb6387eba6863c426'}
+  - {seq: 1, filename: KR6v0249_001.yaml, hash: 'sha256:ef3d070511986d9d727a9597804c1d199c8ce5c2140d3254ca9605eaf2a6d35e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0249_000.markers.yaml, hash: 'sha256:4067a987cce6644e82d4a7bcabc9ba1a0b4107091bbf576b28f34f7481b86303'}
-  - {seq: 1, role: markers, filename: assets/KR6v0249_001.markers.yaml, hash: 'sha256:76962736aba7f14408ed9f5141ecf4251937593b8c646c07342b1419e9e2f846'}
+  - {seq: 1, role: markers, filename: assets/KR6v0249_001.markers.yaml, hash: 'sha256:0d97d08731621ded36698a7a3af5a0e395e2a31558588ef3db40eeffa034651e'}
 table_of_contents:
 - ref:
     seq: 1
@@ -80,4 +80,7 @@ table_of_contents:
   label: 之四　碑側
   type: mulu
   level: 1
-hash: sha256:478deeaf5e9ee6acd83e3f3e05dc2c197cb18ecafa82ce1c3493c54af480e9ba
+hash: sha256:3f4dfe9b70dcd39f84e9b197be644c642cbff88e80c489f66025cdf4e3c78e22
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
